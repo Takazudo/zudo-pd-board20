@@ -1,14 +1,20 @@
 ---
 title: USB-PD Board 20 V
-description: Partial design source and documentation. Schematic rebuild remains pending.
+description: KiCad project settings and partial design source for the 20 V input module.
 ---
 
-20 V input design. Programming intent is recorded. No controller programming image is supplied.
+The design specifies a 20 V USB-PD input. The historical source records the programming intent. No controller programming image is supplied.
 
 ## Scope
 
-This repository contains the board specification, schematic-generation helpers and two pogo-pad footprints. The required symbol library is missing, so you cannot rebuild the schematic from this checkout.
+The repository contains seven design files.
 
-The schematic, PCB and production package are not included. Hardware verification and release remain pending.
+- One KiCad project settings file, `boards/zudo-pd-board20/zudo-pd-board20.kicad_pro`.
+- Four Python files in `scripts/schgen/` covering the board specification, schematic generator and two helpers.
+- Two pogo-pad footprints with four and eight pads respectively.
+
+The settings file references a schematic that is absent from this checkout. The generator requires `symbols/zudo-pd.kicad_sym`, which is also missing, so you cannot rebuild the schematic here. The PCB layout and production package are absent.
+
+Static checks confirmed that only the project and sheet filenames and display names changed in the settings file. The sheet UUID stayed the same. These checks do not establish that the board can be assembled or manufactured. Hardware verification and release remain pending.
 
 [Historical source revision](https://github.com/Takazudo/zudo-pd/tree/f700caa21759c2ef99a6296e100664f996eb4b43)
