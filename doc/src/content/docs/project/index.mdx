@@ -7,13 +7,14 @@ The design specifies a 20 V USB-PD input. The historical source records the prog
 
 ## Scope
 
-The repository contains seven design files.
+The repository contains nine design files.
 
 - One KiCad project settings file, `boards/zudo-pd-board20/zudo-pd-board20.kicad_pro`.
+- Two KiCad library tables, `sym-lib-table` and `fp-lib-table`, beside the project settings file. Both use paths relative to the project directory.
 - Four Python files in `scripts/schgen/` covering the board specification, schematic generator and two helpers.
 - Two pogo-pad footprints with four and eight pads respectively.
 
-The settings file references a schematic that is absent from this checkout. The generator requires `symbols/zudo-pd.kicad_sym`, which is also missing, so you cannot rebuild the schematic here. The PCB layout and production package are absent.
+The settings file references a schematic that is absent from this checkout. The symbol table points to `symbols/zudo-pd.kicad_sym`. This required library is missing, so the generator cannot rebuild the schematic here. The footprint table points to `footprints/kicad/zudo-power.pretty`, which contains only the two pogo-pad footprints. The PCB layout and production package are absent.
 
 Static checks confirmed that only the project and sheet filenames and display names changed in the settings file. The sheet UUID stayed the same. These checks do not establish that the board can be assembled or manufactured. Hardware verification and release remain pending.
 
