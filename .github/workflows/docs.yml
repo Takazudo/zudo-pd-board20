@@ -24,6 +24,7 @@ jobs:
           package-manager-cache: false
       - uses: pnpm/action-setup@v4
       - run: pnpm install --frozen-lockfile --strict-peer-dependencies
+      - run: python3 -B -m unittest discover -s tests
       - run: pnpm check
       - run: pnpm build
       - run: pnpm check:links

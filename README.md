@@ -44,3 +44,9 @@ The initial deployment accepts only the reviewed dashboard template at its origi
 ## Template provenance
 
 The documentation host adapts the [default template](https://github.com/Takazudo/zudo-circuit-doc/tree/1a1fa15921cb7e6af1da392a58ef82775b356af1/packages/create-zudo-circuit-doc/templates/default). Its MIT notice is preserved in [LICENSE.template](LICENSE.template). This notice covers the template materials only.
+
+## 20 V interface
+
+[The r3 contract](contracts/interface.json) records the pin order from the pinned source. JOUT1 pin 3 exposes ATT. The mating J5 pin 3 on the 20 V conversion board is unused. P1 belongs to that conversion board. The input module uses J2 for programming.
+
+Run `python3 -B -m unittest discover -s tests` from the repository root. The checks read the Python specification as data and compare logical pins, including explicit NCs. Board hashes, physical pad counts and peer pins are frozen reference values. These tests cannot remeasure the omitted boards or establish hardware readiness.
