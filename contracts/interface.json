@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "product": "zudo-pd-board20",
+  "revision": "r3",
+  "source": "Takazudo/zudo-pd@f700caa21759c2ef99a6296e100664f996eb4b43",
+  "pcb_sha256": "3cc1affe9901063b3f6a02d5628bd18698304ada89d8e5bfffde3ff600e5782f",
+  "schematic_sha256": "a69c9d0741cb0313932ca5c1f5daf7c0a20a1e380dcdb054b7ad4597dcbed4e5",
+  "intent": {"volts": 20, "amps": 5, "cable": "5 A e-marked", "programming_image": null},
+  "pins_from_1": {
+    "J1": ["GND", "VBUS_IN", "CC1", "CC2", "VBUS_IN", "GND"],
+    "J2": ["SCL", "SDA", "GND", "NC"],
+    "JOUT1": ["VBUS_OUT", "VBUS_OUT", "ATT", "PDOK", "GND", "GND"]
+  },
+  "J1_pad_0": {"net": "GND", "physical_count": 4},
+  "peer": {
+    "product": "zudo-modular-power20",
+    "source_directory": "boards/board-b20-draft",
+    "pcb_sha256": "03ca5a249de03a7e755951bcb5a45742dab201d00ddd0205a1d9d620ed2e7da5",
+    "JOUT1_mates": "J5",
+    "pins_from_1": {
+      "J5": ["VIN", "VIN", "NC", "PDOK", "GND", "GND"],
+      "P1": ["NC", "PDOK", "GND", "NC"]
+    }
+  },
+  "limitations": "Static source evidence only. Requires a matching source and cable. No degraded mode, programming image, integrated peer verification or hardware acceptance."
+}
